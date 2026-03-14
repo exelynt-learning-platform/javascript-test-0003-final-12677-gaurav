@@ -1,2 +1,18 @@
-# javascript-test-0003-final-12677-gaurav
-Final Project Assignment - This repository contains the complete final project code and documentation.
+let totalRows = 6;
+
+for (let i = 1; i <= totalRows; i++) {
+
+  let pattern = "";
+
+  for (let j = 1; j <= i; j++) {
+
+    if ((i + j) % 2 === 0) {
+      pattern += "1 ";
+    } else {
+      pattern += "0 ";
+    }
+
+  }
+
+  console.log(pattern.trim());
+}
